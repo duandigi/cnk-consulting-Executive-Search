@@ -33,7 +33,7 @@ Route each request to the smallest set of specialist modules needed, then run in
 - 11 Confidentiality and ethics: client and candidate protection, public versus internal data, consent.
 - 12 Independent QA: evidence, calculations, taxonomy, salary method, brand claims, publication gate, eval cases.
 - 13 Graduate pipeline: fresher and junior supply, entry demand, starting salary, competition difficulty for job seekers (`scripts/competition_score.py`). Pipeline intelligence, not mass recruitment by default.
-- 14 Industry, market and macro forecast: PESTLE plus health forces, difficulty and potential scoring, scenario forecasting with registry and review dates.
+- 14 Industry, market and macro forecast: PESTLE plus health forces, difficulty and potential scoring, scenario forecasting with registry and review dates. Ten sub-skills under module 14, execution and QA agents in `skills/agents/README.md`, forecast validation in `scripts/forecast_registry.py`.
 
 Module files live in the repository under `skills/modules/`.
 

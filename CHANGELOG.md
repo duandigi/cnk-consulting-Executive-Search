@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0 - 2026-12-18
+
+- Owner rejected talking without doing; module 14 rebuilt as executable system: 10 sub-skills (seven forces, industry structure, scenario forecast, forecast QA calibration), execution and independent QA agent roles, `scripts/forecast_registry.py` validator and scorer with tests.
+- First real forecast test published as example 03: Vietnam FDI manufacturing leadership hiring, 12 months, base scenario 65% moderate growth, registered as F-2026-001 with review date 2027-12-18, using FDI and PMI indicators to November 2026.
+- Automated tests increased from 12 to 14.
+
 ## 0.7.0 - 2026-12-18
 
 - Added module 14 Industry, market and macro forecast: PESTLE plus health force framework with transmission channels to occupations, difficulty and potential scoring kept separate, scenario forecasting with baseline, leading indicators, probability language, sensitivity, forecast registry, and review scoring.

@@ -67,3 +67,18 @@ class TestCompetitionAndTaxonomy(unittest.TestCase):
         r = subprocess.run([sys.executable, str(ROOT / "scripts/salary_benchmark.py"), str(ROOT / "examples/synthetic-jobs-large.csv")], capture_output=True, text=True)
         self.assertEqual(r.returncode, 0); self.assertIn("label=reportable", r.stdout)
         self.assertIn("disclosure=80.0%", r.stdout)
+
+from forecast_registry import validate as forecast_validate, score as forecast_score
+
+class TestForecastRegistry(unittest.TestCase):
+    def test_example_registry_valid(self):
+        with open(ROOT / "examples/forecast-registry.csv", encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        self.assertEqual(forecast_validate(rows), [])
+        self.assertIsNone(forecast_score(rows)["direction"]["hit_rate_percent"])
+    def test_registry_rejects_bad_rows(self):
+        rows = [dict(id="F1", issued="not-date", object="", horizon_months="7",
+                     base_scenario="x", probability_percent="140", assumptions="a",
+                     indicators="b", review_date="2027-01-01")]
+        errors = forecast_validate(rows)
+        self.assertGreaterEqual(len(errors), 4)
