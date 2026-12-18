@@ -21,3 +21,6 @@ FDI demand brief by sector and zone, hard-to-fill role patterns, language premiu
 
 ## Blocking errors
 - Treating investment announcements as immediate vacancies; ignoring zone commute and shift reality; promising first-local-hire timelines without scope definition.
+
+## Deep method
+Phase FDI demand: site selection, construction, ramp-up, steady state, expansion, localization. Each phase has different occupations, language needs, and urgency. Hard-to-fill diagnosis separates pool size, compensation, location, language, confidentiality, and decision speed. Blocking: registered capital read as headcount.

@@ -27,3 +27,7 @@ Deepened modules 01-04 and 08-12, added module 13, expanded taxonomy with title 
 
 ## Fixed in v0.6.0
 Competition score script, taxonomy precision script with synthetic labeled sample, large synthetic salary dataset passing the reportable gate, calibration log and graduate brief templates, snapshot design, SECURITY.md, eval results record, skill version and triggers. Remaining open items are the live-data, hand-labeling, calibration, GitHub About, consultant feedback, and CI permission items above; none can be closed by writing more documents.
+
+## Self-test audit v0.10.0
+
+Owner ordered self-test and gap finding. Findings: roadmap still said 13 modules; README script list missing competition, taxonomy precision, and forecast registry scripts; eval cases stopped at case 8 with no forecast or persona guardrails and results still labeled v0.6.0; module 14 and 15 sub-skills were 9-12 line stubs; modules 08-12 remained thin; master scope did not mention modules 14 and 15. Fixed in v0.10.0: roadmap and scope updated, README scripts completed, eval cases 9-12 added, all 18 sub-skills deepened with inputs, workflow, scoring, output schema, modules 08-12 given deep method sections. Still open: real dataset and adapters, 200 hand-labelled titles, calibration from real searches and forecast outcomes, consultant feedback, CI workflow permission, GitHub About topics.

@@ -23,3 +23,6 @@ Run evals/cases.md after skill changes. Expected behaviors include refusing to r
 
 ## Blocking errors
 - Self-approval; QA without raw evidence; score without error list; delivery with unresolved blocking error.
+
+## Deep method
+QA agents review evidence, calculation, taxonomy and salary, forecast, persona and culture, brand and confidentiality independently. Blocking errors fail delivery regardless of score. Errors return to responsible agent with location, cause, required fix, re-check. Eval cases in evals/cases.md run on every release.

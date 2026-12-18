@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.0 - 2026-12-18
+
+- Self-test audit at owner order: found stale roadmap module count, incomplete README script list, eval cases missing forecast and persona guardrails, stub sub-skills, thin modules 08-12, master scope missing modules 14-15. All fixed; see docs/quality-audit.md.
+- Eval cases increased from 8 to 12. Automated tests 14.
+
 ## 0.9.0 - 2026-12-18
 
 - Added module 15 Candidate persona, psychology and culture with 8 sub-skills: personality from behavior, level and education mindset, vision and ambition, psychological drivers, host-country culture, Vietnam regional culture, numerology belief layer, expert judgment and advice.

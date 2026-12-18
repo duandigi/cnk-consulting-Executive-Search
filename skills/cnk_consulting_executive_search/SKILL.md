@@ -43,7 +43,7 @@ Module files live in the repository under `skills/modules/`.
 - Managers, department heads, directors, C-level leaders, specialists, and hard-to-fill or confidential roles.
 - FDI and Vietnamese companies across manufacturing, industrial, automotive, electronics, logistics and supply chain, technology, pharmaceuticals and healthcare, banking and finance, sales, and corporate functions.
 - Segment by function, seniority, industry, location, company type, language, employment model, and salary basis.
-- General labour and mass volume hiring stay out of scope unless Hoàng or the CNK team expands the brief. Graduate pipeline analysis is in scope as intelligence under module 13.
+- General labour and mass volume hiring stay out of scope unless Hoàng or the CNK team expands the brief. Graduate pipeline analysis is in scope as intelligence under module 13. Industry and macro forecasting under module 14 and candidate persona, psychology, and culture under module 15 are in scope as expert analysis; belief readings are optional, requested, labeled, and weightless in decisions.
 
 ## Evidence layers
 

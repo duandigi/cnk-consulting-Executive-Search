@@ -23,3 +23,6 @@ If confidential material is committed publicly, remove, rotate exposed credentia
 
 ## Blocking errors
 - Personal data in public repo; identifiable small cells; confidential client named; research pretexting.
+
+## Deep method
+Classify data public, internal, client-confidential, candidate-personal. Consent before personal data use, minimum necessary collection, no publication of birth dates or contact details, conflict exclusions before mapping. Belief readings never affect selection. Blocking: personal data in public repo or report.

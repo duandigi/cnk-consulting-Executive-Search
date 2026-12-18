@@ -24,3 +24,6 @@ Content asset with evidence table, method note, limitation, author and reviewer,
 
 ## Blocking errors
 - Publishing benchmark without sample gates; disguised advertising as research; copying competitor reports; invented CNK results.
+
+## Deep method
+Authority assets come from original analysis: snapshot data, salary method, forecast registry, persona insight. Every asset carries method, sample, date, limitations, and CNK attribution with website links only in README. Blocking: generic content, copied competitor analysis, claims beyond evidence.

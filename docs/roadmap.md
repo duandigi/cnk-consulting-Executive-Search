@@ -2,7 +2,7 @@
 
 ## Phase 1: foundation
 
-- Master skill and 13 modules, including graduate pipeline added after the 2026-12-18 fresher-market skill test.
+- Master skill and 15 modules: graduate pipeline (13), industry and macro forecast with 10 sub-skills (14), candidate persona, psychology and culture with 8 sub-skills (15), execution and independent QA agents.
 - Source registry, taxonomy, data dictionary, templates, QA gates.
 - Original schema validator and salary benchmark script tested on synthetic data.
 

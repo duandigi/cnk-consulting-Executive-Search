@@ -21,3 +21,6 @@ Competitor matrix with evidence dates, white-space reading for CNK, content gaps
 
 ## Blocking errors
 - Copying competitor content or data; presenting marketing claims as verified capability; naming confidential client relationships without public evidence.
+
+## Deep method
+Map competitors by segment served, seniority, geography, fee model if public, content authority, consultant visibility, and claim verification. Separate public positioning from proven delivery. Score threat by overlap with CNK segments, not by brand size. Blocking: copying competitor content, unverified client logos, fee claims without source.
