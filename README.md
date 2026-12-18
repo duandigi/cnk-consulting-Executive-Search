@@ -4,7 +4,7 @@ Dự án nghiên cứu thị trường công khai phục vụ **Team CNK Consult
 
 Tên hiển thị: **cnk-consulting-Executive Search**. Tên kỹ thuật trên GitHub: `cnk-consulting-Executive-Search` vì GitHub không dùng khoảng trắng trong tên repo.
 
-Trạng thái: repo công khai trên GitHub tại https://github.com/duandigi/cnk-consulting-Executive-Search Giấy phép: MIT, xem `LICENSE`. Nội dung gốc của CNK được dùng lại theo MIT; số liệu và tài liệu của bên thứ ba vẫn thuộc chủ sở hữu của chúng.
+Trạng thái: repo công khai trên GitHub tại https://github.com/duandigi/cnk-consulting-Executive-Search. Giấy phép: MIT, xem `LICENSE`. Nội dung gốc của CNK được dùng lại theo MIT; số liệu và tài liệu của bên thứ ba vẫn thuộc chủ sở hữu của chúng.
 
 Source website: https://cnk-consulting.com.vn/
 
@@ -46,13 +46,14 @@ It defines source hierarchy, research workflow, salary benchmark rules, talent-s
 ## Repository structure
 
 - `skills/cnk_consulting_executive_search/` — master skill named cnk-consulting-Executive Search.
-- `skills/modules/` — 12 specialist modules from market intelligence to independent QA.
+- `skills/modules/` — 13 specialist modules from market intelligence to graduate pipeline.
 - `docs/` — learning log, architecture, source registry, roadmap, GitHub metadata, and playbooks.
 - `taxonomy/` — Vietnamese and English function, seniority, industry, and location taxonomy.
-- `templates/` — client brief, salary benchmark, talent map, competitor matrix, and QA checklist.
-- `scripts/` — original schema validator and salary benchmark tools.
-- `examples/` — dữ liệu synthetic ghi rõ để test công cụ và báo cáo mẫu 01.
-- `tests/` — test tự động cho validator và salary benchmark.
+- `templates/` — client brief, salary benchmark, talent map, scarcity feasibility, competitor matrix, QA checklist and QA scorecard.
+- `scripts/` — original schema validator, salary benchmark, scarcity score, and consistency check tools.
+- `examples/` — dữ liệu synthetic ghi rõ để test công cụ, báo cáo mẫu 01 và bài test 02 về việc làm sinh viên mới ra trường.
+- `tests/` — test tự động cho validator, salary benchmark và scarcity score.
+- `evals/` — bộ case đánh giá hành vi skill sau mỗi lần nâng cấp.
 - `data/` — data dictionary only. Do not commit confidential client or candidate data.
 - `reports/` — report template and approved public outputs.
 

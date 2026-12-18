@@ -2,37 +2,27 @@
 
 Part of **cnk-consulting-Executive Search** for Team CNK Consulting Việt Nam, built by Duẩn Digi.
 
-Source: website chính thức của CNK
+Source: official CNK website. Website links are kept only in the repository README, maximum two.
 
-## Scope
+## Purpose
+Read the official labor market correctly before interpreting hiring demand: labor force, employment, unemployment, underemployment, informal work, income, trained-labor share, sector and regional structure, FDI signals.
 
-- Official labor statistics, sector structure, regional context, FDI signals, productivity, informality, trained workers, and income context.
-- Segment by function, seniority, industry, location, company type, and language when relevant.
-- Label evidence as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
+## Source order
+1. Cục Thống kê releases for labor force, employment, unemployment, income. Cite release, period, population, denominator.
+2. Bộ Nội vụ labor bulletins for policy and interpretation, labeled interpretation, not raw data.
+3. BHXH aggregates for formal insured employment; excludes informal work by construction.
+4. ILOSTAT for long series and definitions; note definition differences vs national series.
+5. FDI official releases (FIA, Bộ Tài chính) for registered and implemented capital, project counts, sector and province. Registered capital is not jobs created.
 
-## Method
-
-- Define the decision and confidentiality level before research.
-- Record source, URL, access date, period, sample, coverage, bias, and permitted use.
-- Keep raw evidence separate from cleaned analysis.
-- Report missing data and limitations instead of filling gaps with assumptions.
+## Reading rules
+- Youth unemployment 15-24 is not graduate unemployment. The group includes non-university youth and students.
+- Low headline unemployment with high informal share means job quality, not job quantity, is the constraint.
+- Quarterly figures are seasonal; compare year-on-year and 9-month or annual averages before claiming trend.
+- Income averages hide distribution; never compare average worker income with executive salary bands as if one market.
+- Regional figures need the administrative boundary version stated after province mergers.
 
 ## Output
+Market context brief: headline indicators with period and denominator, sector and regional structure, FDI signal, what it means for the brief, what it cannot prove.
 
-- Official source table, period, unit, denominator, interpretation, and limitation.
-- Answer first, then evidence, method, limitation, recommendation, and next step.
-
-## Quality gate
-
-- Verify headline claims against original sources.
-- Verify CNK claims against the official CNK website or direct team confirmation.
-- Pass independent QA before client-facing or public delivery.
-
-## Module-specific checklist
-
-- Inputs: Official releases, sector employment, income, FDI context.
-- Common error to block: Do not use national averages as executive salary evidence.
-- Required output detail: Source table with period, unit, denominator, and release date.
-- Evidence label every claim as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
-- Record source, URL, access date, sample, bias, and limitation before delivery.
-- Escalate to master skill when evidence is weak, confidential, or outside CNK scope.
+## Blocking errors
+- Reading youth rate as graduate rate; registered FDI capital as employment; one quarter as trend; average income as benchmark for a specific role.

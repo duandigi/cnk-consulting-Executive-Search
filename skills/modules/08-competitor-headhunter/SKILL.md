@@ -2,37 +2,22 @@
 
 Part of **cnk-consulting-Executive Search** for Team CNK Consulting Việt Nam, built by Duẩn Digi.
 
-Source: website chính thức của CNK
+Source: official CNK website. Website links are kept only in the repository README, maximum two.
 
-## Scope
-
-- Competitor positioning, sectors, services, fees when public, authority content, team signals, and claim verification.
-- Segment by function, seniority, industry, location, company type, and language when relevant.
-- Label evidence as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
+## Purpose
+Understand competing search firms from public evidence: positioning, sectors, services, seniority focus, authority content, published claims.
 
 ## Method
+- Universe: international search firms with Vietnam presence, regional firms, local headhunters, in-house executive hiring of large employers as substitute competitor.
+- Per competitor record: claimed sectors, functions, seniority, geography, service model, fee or guarantee claims only when publicly stated, content assets, report cadence, language of operation.
+- Separate claimed positioning from evidence: published reports, case evidence, team profiles, client logos only when public.
+- Track changes quarterly; a website claim is marketing until corroborated.
 
-- Define the decision and confidentiality level before research.
-- Record source, URL, access date, period, sample, coverage, bias, and permitted use.
-- Keep raw evidence separate from cleaned analysis.
-- Report missing data and limitations instead of filling gaps with assumptions.
+## Scoring
+Positioning clarity, sector depth evidence, authority content quality, report originality, bilingual capability, FDI coverage. Score 0-5 per dimension with evidence link and date; no score without evidence.
 
 ## Output
+Competitor matrix with evidence dates, white-space reading for CNK, content gaps CNK can own with original data.
 
-- Competitor matrix separating verified facts from marketing claims.
-- Answer first, then evidence, method, limitation, recommendation, and next step.
-
-## Quality gate
-
-- Verify headline claims against original sources.
-- Verify CNK claims against the official CNK website or direct team confirmation.
-- Pass independent QA before client-facing or public delivery.
-
-## Module-specific checklist
-
-- Inputs: Competitor websites, services, sectors, authority content.
-- Common error to block: Separate verified facts from marketing claims.
-- Required output detail: Competitor matrix with source and access date per claim.
-- Evidence label every claim as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
-- Record source, URL, access date, sample, bias, and limitation before delivery.
-- Escalate to master skill when evidence is weak, confidential, or outside CNK scope.
+## Blocking errors
+- Copying competitor content or data; presenting marketing claims as verified capability; naming confidential client relationships without public evidence.

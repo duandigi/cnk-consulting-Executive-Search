@@ -2,37 +2,24 @@
 
 Part of **cnk-consulting-Executive Search** for Team CNK Consulting Việt Nam, built by Duẩn Digi.
 
-Source: website chính thức của CNK
+Source: official CNK website. Website links are kept only in the repository README, maximum two.
 
-## Scope
+## Purpose
+Protect clients, candidates, and the public repository. Research value never justifies exposing a confidential search or a person's private data.
 
-- Client and candidate confidentiality, consent, public versus internal data, personal-data minimization, and publication review.
-- Segment by function, seniority, industry, location, company type, and language when relevant.
-- Label evidence as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
+## Classification
+- Public: published statistics, public postings, approved reports, synthetic examples.
+- Internal: aggregate search learning, calibration outcomes without identifiers.
+- Confidential: client identity in confidential search, shortlists, candidate profiles, fees, negotiation positions. Never enters public repository.
 
-## Method
+## Rules
+- Candidate data only with lawful basis and consent in team systems; public maps contain company types and pools, not people.
+- Aggregate reporting suppresses cells small enough to identify a client or candidate.
+- Do-not-poach and conflict exclusions applied before mapping.
+- Public research never misrepresents identity or purpose to extract non-public information.
 
-- Define the decision and confidentiality level before research.
-- Record source, URL, access date, period, sample, coverage, bias, and permitted use.
-- Keep raw evidence separate from cleaned analysis.
-- Report missing data and limitations instead of filling gaps with assumptions.
+## Incident rule
+If confidential material is committed publicly, remove, rotate exposed credentials if any, notify owner, record lesson. Deletion from HEAD does not erase history; treat as exposed.
 
-## Output
-
-- Confidentiality checklist and redaction decision for every output.
-- Answer first, then evidence, method, limitation, recommendation, and next step.
-
-## Quality gate
-
-- Verify headline claims against original sources.
-- Verify CNK claims against the official CNK website or direct team confirmation.
-- Pass independent QA before client-facing or public delivery.
-
-## Module-specific checklist
-
-- Inputs: Client brief, candidate data classification, publication audience.
-- Common error to block: Minimize personal data and require consent where needed.
-- Required output detail: Redaction decision and confidentiality checklist.
-- Evidence label every claim as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
-- Record source, URL, access date, sample, bias, and limitation before delivery.
-- Escalate to master skill when evidence is weak, confidential, or outside CNK scope.
+## Blocking errors
+- Personal data in public repo; identifiable small cells; confidential client named; research pretexting.

@@ -2,37 +2,25 @@
 
 Part of **cnk-consulting-Executive Search** for Team CNK Consulting Việt Nam, built by Duẩn Digi.
 
-Source: website chính thức của CNK
+Source: official CNK website. Website links are kept only in the repository README, maximum two.
 
-## Scope
+## Purpose
+Turn raw postings into comparable clean records with measured mapping quality.
 
-- Raw to clean schema, dedupe stages, Vietnamese and English title mapping, skill normalization, missing-field audit.
-- Segment by function, seniority, industry, location, company type, and language when relevant.
-- Label evidence as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
+## Pipeline
+Raw preserved unchanged. Clean layer applies: salary parsing, title normalization, taxonomy mapping for function, seniority, industry, location, company type, language, skills; dedupe; missing-field audit; parse status per record.
 
-## Method
+## Taxonomy rules
+- Map Vietnamese and English titles using taxonomy/title-aliases.csv; keep title_raw always.
+- Seniority from scope signals, not title alone. Intern, fresher under 1 year, junior 1-3 years are distinct levels.
+- Unmapped items go to an audit list with frequency; taxonomy grows from audit list, not guesses.
+- Location uses location_vi canonical names; industrial zones mapped to province with zone noted.
 
-- Define the decision and confidentiality level before research.
-- Record source, URL, access date, period, sample, coverage, bias, and permitted use.
-- Keep raw evidence separate from cleaned analysis.
-- Report missing data and limitations instead of filling gaps with assumptions.
+## Quality measurement
+Hand-label at least 200 titles before trusting automated mapping. Report precision per field; function and seniority precision under 90% blocks publishable segment claims. Salary parse accuracy checked against original text on a sample.
 
 ## Output
+Clean dataset summary: raw, duplicate, final counts; field completeness; unmapped rate; mapping precision; salary disclosure rate.
 
-- Clean dataset, dedupe audit, unmapped list, parse-status report, taxonomy precision note.
-- Answer first, then evidence, method, limitation, recommendation, and next step.
-
-## Quality gate
-
-- Verify headline claims against original sources.
-- Verify CNK claims against the official CNK website or direct team confirmation.
-- Pass independent QA before client-facing or public delivery.
-
-## Module-specific checklist
-
-- Inputs: Raw records, taxonomy files, unmapped audit list.
-- Common error to block: Do not force-map ambiguous titles to inflate coverage.
-- Required output detail: Clean CSV plus dedupe, missingness, and unmapped report.
-- Evidence label every claim as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
-- Record source, URL, access date, sample, bias, and limitation before delivery.
-- Escalate to master skill when evidence is weak, confidential, or outside CNK scope.
+## Blocking errors
+- Overwriting raw text; silent taxonomy guesses; title-only seniority; publishing segments built on unmeasured mapping.

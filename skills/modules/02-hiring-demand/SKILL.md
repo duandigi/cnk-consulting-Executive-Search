@@ -2,37 +2,26 @@
 
 Part of **cnk-consulting-Executive Search** for Team CNK Consulting Việt Nam, built by Duẩn Digi.
 
-Source: website chính thức của CNK
+Source: official CNK website. Website links are kept only in the repository README, maximum two.
 
-## Scope
-
-- Public job postings and company career pages for management, specialist, director, C-level, and hard-to-fill demand.
-- Segment by function, seniority, industry, location, company type, and language when relevant.
-- Label evidence as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
+## Purpose
+Measure visible employer demand from public postings without mistaking postings for the whole labor market.
 
 ## Method
+- Define segment before collection: function, seniority, industry, location, company type, language, experience band.
+- Record per posting: source, URL, posted date, collected date, title raw, company, location, salary text, experience text, skills, dedupe key, parse status.
+- Dedupe in order: URL or posting ID; normalized title plus company plus location; near-duplicate description. Report raw, duplicate, final counts.
+- Agency and reposted roles flagged separately; one employer with many reposts is persistence signal, not many employers.
+- Demand change needs repeated snapshots with identical query design. One snapshot describes level, never growth.
 
-- Define the decision and confidentiality level before research.
-- Record source, URL, access date, period, sample, coverage, bias, and permitted use.
-- Keep raw evidence separate from cleaned analysis.
-- Report missing data and limitations instead of filling gaps with assumptions.
+## Metrics
+Unique postings, unique employers, postings per employer, freshness distribution, repost rate, salary disclosure rate, experience-band mix, language requirement share, location mix.
+
+## Bias register
+Platform segment bias, urban white-collar bias, agency duplication, confidential roles invisible, mass hiring underrepresented on professional boards. State bias beside every demand claim.
 
 ## Output
+Demand table by segment with n, unique employers, period, sources, dedupe counts, bias note, and comparison only across identical snapshot designs.
 
-- Unique postings, unique employers, role mix, location mix, freshness, repost signal, sample bias.
-- Answer first, then evidence, method, limitation, recommendation, and next step.
-
-## Quality gate
-
-- Verify headline claims against original sources.
-- Verify CNK claims against the official CNK website or direct team confirmation.
-- Pass independent QA before client-facing or public delivery.
-
-## Module-specific checklist
-
-- Inputs: Public postings, employer pages, posting dates, repost signals.
-- Common error to block: Do not call posting volume total market demand.
-- Required output detail: Unique postings and employers by function, seniority, industry, location.
-- Evidence label every claim as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
-- Record source, URL, access date, sample, bias, and limitation before delivery.
-- Escalate to master skill when evidence is weak, confidential, or outside CNK scope.
+## Blocking errors
+- Postings presented as total market demand; reposts counted as new demand; growth claimed from one snapshot; confidential executive demand inferred from public boards alone.

@@ -2,7 +2,7 @@
 
 ## Phase 1: foundation
 
-- Master skill and 12 modules.
+- Master skill and 13 modules, including graduate pipeline added after the 2026-12-18 fresher-market skill test.
 - Source registry, taxonomy, data dictionary, templates, QA gates.
 - Original schema validator and salary benchmark script tested on synthetic data.
 
@@ -23,5 +23,6 @@
 ## Phase 4: optimization with the team
 
 - Consultant feedback loop on brief feasibility and salary advice.
+- Eval cases in `evals/cases.md` run after every skill change; calibration log reviewed quarterly.
 - Report quality scoring and error log.
 - Module upgrades recorded in changelog with evidence and test results.

@@ -15,6 +15,7 @@ Source: website chính thức của CNK
 - Talent scarcity, language premium, adjacent-industry transferability, and search feasibility.
 - Competitor headhunter positioning, sectors, services, and published authority content.
 - FDI hiring demand and hard-to-fill roles in Vietnam.
+- Graduate and entry-level pipeline: supply, entry demand, starting salary, competition difficulty.
 
 ## Evidence layers
 

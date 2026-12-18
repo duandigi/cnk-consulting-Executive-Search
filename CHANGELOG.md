@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.5.0 - 2026-12-18
+
+- Owner review found the repository still weak; audit recorded in `docs/quality-audit.md`.
+- Deepened the remaining nine template modules (01-04, 08-12) with specific method, metrics, scoring, and blocking errors.
+- Added module 13 Graduate pipeline after the fresher-market test exposed missing entry-level method, competition difficulty score, and graduate supply sources.
+- Taxonomy expanded: seniority now includes intern, fresher, junior; new title-aliases file; more functions, industries, skills, locations, company types, languages.
+- Source registry added education, FDI, JobOKO, Reeracoen, and international salary-survey publishers with bias notes.
+- Added eval cases, QA scorecard template, GitHub Actions test workflow, and the fresher-market test as example 02.
+- Consistency check now also verifies the two-website-link rule, 13-module count, and taxonomy duplicates, and skips absent local copies so CI passes on clean checkout.
+
 ## 0.4.0 - 2026-12-18
 
 - Deepened the three core modules after owner review: 05 Salary benchmark (compensation decomposition, Vietnam gross/net conversion rules, segment comparability score, sample gates, triangulation, offer bands), 06 Talent mapping (company universe layers, Tier A/B/C, transferability matrix, title variants with scope signals, organization inference confidence, search waves), 07 Scarcity and feasibility (8-signal weighted scarcity score, evidence strength separated from score, feasibility rating, three scenarios, sensitivity, calibration log). Each deep module carries a synthetic worked example and blocking errors.

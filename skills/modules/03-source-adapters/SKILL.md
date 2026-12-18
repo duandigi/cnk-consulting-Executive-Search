@@ -2,37 +2,25 @@
 
 Part of **cnk-consulting-Executive Search** for Team CNK Consulting Việt Nam, built by Duẩn Digi.
 
-Source: website chính thức của CNK
+Source: official CNK website. Website links are kept only in the repository README, maximum two.
 
-## Scope
+## Purpose
+Design lawful, low-volume, reproducible collection per source. No adapter activates without a recorded gate review.
 
-- Source registry, adapter design, public-page access, rate limits, robots and terms checks, adapter health, and failure isolation.
-- Segment by function, seniority, industry, location, company type, and language when relevant.
-- Label evidence as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
+## Adapter gate checklist
+Terms review, robots review, permitted fields, rate limit, user-agent honesty, failure handling, parse accuracy on a hand-checked sample of at least 30 postings, owner approval, review date.
 
-## Method
+## Hard rules
+- Public pages only. No bypassing CAPTCHA, bot protection, login walls, or paywalls.
+- No private candidate or recruiter personal data. Company-level public facts only.
+- Low volume, cache by query, stop on rate-limit or block signals; never rotate identity to evade limits.
+- Raw layer preserves original text and URL; clean layer is derived and reproducible.
 
-- Define the decision and confidentiality level before research.
-- Record source, URL, access date, period, sample, coverage, bias, and permitted use.
-- Keep raw evidence separate from cleaned analysis.
-- Report missing data and limitations instead of filling gaps with assumptions.
+## Health monitoring
+Per adapter: last successful run, parse failure rate, field completeness, schema change detection, block events. A silent adapter producing stale data is worse than a stopped adapter; label stale data with collection date in every output.
 
 ## Output
+Adapter design record per source in the source registry: status, fields, limits, accuracy, owner, next review.
 
-- Source matrix with permitted use, fields, coverage, bias, access date, and health status.
-- Answer first, then evidence, method, limitation, recommendation, and next step.
-
-## Quality gate
-
-- Verify headline claims against original sources.
-- Verify CNK claims against the official CNK website or direct team confirmation.
-- Pass independent QA before client-facing or public delivery.
-
-## Module-specific checklist
-
-- Inputs: Terms, robots, field map, sample pages, rate limit.
-- Common error to block: Never bypass login, CAPTCHA, bot protection, or paywalls.
-- Required output detail: Adapter gate record with owner approval before activation.
-- Evidence label every claim as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
-- Record source, URL, access date, sample, bias, and limitation before delivery.
-- Escalate to master skill when evidence is weak, confidential, or outside CNK scope.
+## Blocking errors
+- Collecting before gate review; evading blocks; storing personal data; publishing stale snapshot as current demand.

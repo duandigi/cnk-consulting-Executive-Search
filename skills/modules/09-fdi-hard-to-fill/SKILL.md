@@ -2,37 +2,22 @@
 
 Part of **cnk-consulting-Executive Search** for Team CNK Consulting Việt Nam, built by Duẩn Digi.
 
-Source: website chính thức của CNK
+Source: official CNK website. Website links are kept only in the repository README, maximum two.
 
-## Scope
+## Purpose
+Analyze hiring where FDI plants, technical depth, bilingual requirements, confidentiality, or first-local-hire status make roles hard to fill.
 
-- FDI plant and office hiring, bilingual roles, technical specialists, confidential searches, first local hires, and rare profiles.
-- Segment by function, seniority, industry, location, company type, and language when relevant.
-- Label evidence as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
+## Demand signals
+New plant announcements, expansion phases, industrial-zone occupancy, supplier ecosystem growth, expatriate-to-local leadership transition, customer audit requirements. Registered capital alone is not a hiring signal; construction and equipment phases precede leadership hiring.
 
-## Method
+## Role patterns
+Plant and operations leadership, quality and EHS, engineering and maintenance, supply chain, finance with IFRS and parent reporting, HR with labor-law depth, sales engineering. Each pattern records language pair, certification, customer standard, shift and zone constraints.
 
-- Define the decision and confidentiality level before research.
-- Record source, URL, access date, period, sample, coverage, bias, and permitted use.
-- Keep raw evidence separate from cleaned analysis.
-- Report missing data and limitations instead of filling gaps with assumptions.
+## Feasibility link
+Feed scarcity module with language constraint, zone location, scope specificity, and competitor plant hiring. First-local-hire roles add ambiguity risk: scope undefined, reporting line abroad, no local predecessor. Price that risk into band and timeline scenarios.
 
 ## Output
+FDI demand brief by sector and zone, hard-to-fill role patterns, language premium evidence, brief design warnings.
 
-- FDI demand note, language and location constraints, target pools, search risks.
-- Answer first, then evidence, method, limitation, recommendation, and next step.
-
-## Quality gate
-
-- Verify headline claims against original sources.
-- Verify CNK claims against the official CNK website or direct team confirmation.
-- Pass independent QA before client-facing or public delivery.
-
-## Module-specific checklist
-
-- Inputs: Plant context, reporting line, language, technical must-haves.
-- Common error to block: Do not expose confidential search facts in public research.
-- Required output detail: FDI constraints, target pools, risks, and brief trade-offs.
-- Evidence label every claim as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
-- Record source, URL, access date, sample, bias, and limitation before delivery.
-- Escalate to master skill when evidence is weak, confidential, or outside CNK scope.
+## Blocking errors
+- Treating investment announcements as immediate vacancies; ignoring zone commute and shift reality; promising first-local-hire timelines without scope definition.

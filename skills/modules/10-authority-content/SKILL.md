@@ -2,37 +2,25 @@
 
 Part of **cnk-consulting-Executive Search** for Team CNK Consulting Việt Nam, built by Duẩn Digi.
 
-Source: website chính thức của CNK
+Source: official CNK website. Website links are kept only in the repository README, maximum two.
 
-## Scope
+## Purpose
+Turn original CNK research into authority assets: quarterly hiring report, salary benchmark notes, FDI talent briefs, graduate pipeline analysis. Content must carry evidence a competitor cannot copy from public summaries.
 
-- Original CNK analysis, charts, report angles, SEO input, source citation, and website attribution.
-- Segment by function, seniority, industry, location, company type, and language when relevant.
-- Label evidence as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
+## Asset ladder
+1. Data note: one verified figure, method, limitation. Fast, citable.
+2. Segment brief: demand, salary, scarcity for one function or industry.
+3. Quarterly report: repeated snapshot comparison, trend with identical design.
+4. Annual benchmark: survey triangulation, calibration outcomes in aggregate.
 
-## Method
-
-- Define the decision and confidentiality level before research.
-- Record source, URL, access date, period, sample, coverage, bias, and permitted use.
-- Keep raw evidence separate from cleaned analysis.
-- Report missing data and limitations instead of filling gaps with assumptions.
+## Rules
+- Every figure carries sample, period, source, definition. Synthetic examples labeled synthetic, never cited as market data.
+- CNK claims verified against official CNK website or team confirmation before publication.
+- Website links follow owner rule: maximum two in repository README; content assets link per channel policy and approval.
+- SEO input from keyword and intent research; search optimization never changes a number.
 
 ## Output
+Content asset with evidence table, method note, limitation, author and reviewer, publication approval record.
 
-- Content brief with verified facts, original insight, chart data, claims needing team confirmation.
-- Answer first, then evidence, method, limitation, recommendation, and next step.
-
-## Quality gate
-
-- Verify headline claims against original sources.
-- Verify CNK claims against the official CNK website or direct team confirmation.
-- Pass independent QA before client-facing or public delivery.
-
-## Module-specific checklist
-
-- Inputs: Verified research, chart data, CNK website claims.
-- Common error to block: No fabricated CNK results, clients, fees, or guarantees.
-- Required output detail: Content brief with evidence, original insight, and claims needing confirmation.
-- Evidence label every claim as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
-- Record source, URL, access date, sample, bias, and limitation before delivery.
-- Escalate to master skill when evidence is weak, confidential, or outside CNK scope.
+## Blocking errors
+- Publishing benchmark without sample gates; disguised advertising as research; copying competitor reports; invented CNK results.

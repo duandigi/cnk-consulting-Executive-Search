@@ -31,7 +31,8 @@ Route each request to the smallest set of specialist modules needed, then run in
 - 09 FDI and hard-to-fill hiring: plant, technical, bilingual, confidential, and first-local-hire roles.
 - 10 Authority content: original analysis, charts, source citation, CNK website attribution, SEO input.
 - 11 Confidentiality and ethics: client and candidate protection, public versus internal data, consent.
-- 12 Independent QA: evidence, calculations, taxonomy, salary method, brand claims, publication gate.
+- 12 Independent QA: evidence, calculations, taxonomy, salary method, brand claims, publication gate, eval cases.
+- 13 Graduate pipeline: fresher and junior supply, entry demand, starting salary, competition difficulty for job seekers. Pipeline intelligence, not mass recruitment by default.
 
 Module files live in the repository under `skills/modules/`.
 
@@ -40,7 +41,7 @@ Module files live in the repository under `skills/modules/`.
 - Managers, department heads, directors, C-level leaders, specialists, and hard-to-fill or confidential roles.
 - FDI and Vietnamese companies across manufacturing, industrial, automotive, electronics, logistics and supply chain, technology, pharmaceuticals and healthcare, banking and finance, sales, and corporate functions.
 - Segment by function, seniority, industry, location, company type, language, employment model, and salary basis.
-- General labour and mass volume hiring stay out of scope unless Hoàng or the CNK team expands the brief.
+- General labour and mass volume hiring stay out of scope unless Hoàng or the CNK team expands the brief. Graduate pipeline analysis is in scope as intelligence under module 13.
 
 ## Evidence layers
 

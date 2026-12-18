@@ -18,6 +18,11 @@ Last reviewed: 2026-12-18. Review terms, robots, and adapter health before every
 | ITviec | https://itviec.com/ | Hiring demand | Technology roles | Check terms and robots before collection | Low volume, no bypass | Not built | IT only |
 | TopDev | https://topdev.vn/ | Hiring demand | Technology roles | Check terms and robots before collection | Low volume, no bypass | Not built | IT only |
 | Navigos Group | https://www.navigosgroup.com/ | Salary benchmark | Talent Guide release and cited benchmarks | Cite publisher, do not redistribute gated tables | Manual | Manual | Survey sample and definitions |
+| Bộ Giáo dục và Đào tạo | https://moet.gov.vn/ | Graduate supply | Graduate counts, vocational employment, education policy | Public releases, state definition and response bias | Manual | Manual | Institution survey bias |
+| Cục Đầu tư nước ngoài | https://fia.mof.gov.vn/ | FDI signal | Registered and implemented FDI by sector and province | Public releases | Manual | Manual | Registered capital is not jobs |
+| JobOKO | https://joboko.com/ | Hiring demand and salary | Posting-based demand and starting salary reports | Cite publisher, sample, period; check terms | Manual | Not built | Platform segment bias |
+| Reeracoen Vietnam | https://www.reeracoen.com.vn/ | Salary benchmark | Salary guide and hiring trend reports | Cite publisher and fieldwork period | Manual | Manual | Client-segment bias |
+| Robert Walters, ManpowerGroup, Adecco Vietnam | Publisher websites | Salary benchmark | Salary surveys and hiring outlooks | Cite publisher, sample, definition; no gated table redistribution | Manual | Manual | Survey sample bias |
 | CNK Consulting | website chính thức của CNK | Brand source | CNK identity, services, team, published claims | Verify live before republication | Manual | Manual | Marketing claims need verification |
 
 ## Adapter gate

@@ -2,37 +2,24 @@
 
 Part of **cnk-consulting-Executive Search** for Team CNK Consulting Việt Nam, built by Duẩn Digi.
 
-Source: website chính thức của CNK
+Source: official CNK website. Website links are kept only in the repository README, maximum two.
 
-## Scope
+## Purpose
+Independent review before client-facing or public delivery. Producer never self-approves.
 
-- Independent review of evidence, calculations, dedupe, taxonomy, salary method, brand claims, confidentiality, and publication readiness.
-- Segment by function, seniority, industry, location, company type, and language when relevant.
-- Label evidence as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
+## QA scopes
+1. Evidence: every headline figure traced to original source, period, denominator, definition.
+2. Calculation: medians, percentiles, disclosure rates, scarcity scores recomputed from raw or signal tables.
+3. Taxonomy: mapping precision, unmapped rate, seniority scope signals.
+4. Salary method: basis consistency, comparability, sample gates, midpoint labeling.
+5. Brand and confidentiality: CNK claims verified, no personal or confidential data, link rule respected.
+6. Language: claims match evidence strength; no promise language; limitations visible, not buried.
 
-## Method
+## Scorecard
+Use templates/qa-scorecard.md. Each scope scored 0-100 with errors listed by severity. Any blocking error fails delivery regardless of total score. Averaging never hides a failed scope.
 
-- Define the decision and confidentiality level before research.
-- Record source, URL, access date, period, sample, coverage, bias, and permitted use.
-- Keep raw evidence separate from cleaned analysis.
-- Report missing data and limitations instead of filling gaps with assumptions.
+## Eval cases
+Run evals/cases.md after skill changes. Expected behaviors include refusing to read youth unemployment as graduate unemployment, suppressing small-sample medians, and labeling synthetic data.
 
-## Output
-
-- QA verdict with errors by severity, required fixes, and recheck result.
-- Answer first, then evidence, method, limitation, recommendation, and next step.
-
-## Quality gate
-
-- Verify headline claims against original sources.
-- Verify CNK claims against the official CNK website or direct team confirmation.
-- Pass independent QA before client-facing or public delivery.
-
-## Module-specific checklist
-
-- Inputs: Full artifact, sources, calculations, taxonomy, brand claims.
-- Common error to block: Producer never self-approves client-facing or public work.
-- Required output detail: QA verdict, error severity, fixes, and recheck result.
-- Evidence label every claim as official fact, sampled evidence, benchmark, consultant input, inference, or recommendation.
-- Record source, URL, access date, sample, bias, and limitation before delivery.
-- Escalate to master skill when evidence is weak, confidential, or outside CNK scope.
+## Blocking errors
+- Self-approval; QA without raw evidence; score without error list; delivery with unresolved blocking error.
