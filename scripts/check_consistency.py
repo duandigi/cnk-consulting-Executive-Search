@@ -52,8 +52,8 @@ def main():
     bad += 0 if ok else 1
     # Module count matches master skill expectation.
     modules = sorted((ROOT / "skills/modules").glob("*/SKILL.md"))
-    ok = len(modules) == 14
-    print(("OK " if ok else "FAIL ") + f"modules={len(modules)} expected=14")
+    ok = len(modules) == 15
+    print(("OK " if ok else "FAIL ") + f"modules={len(modules)} expected=15")
     bad += 0 if ok else 1
     # Taxonomy first-column duplicates.
     for path in sorted((ROOT / "taxonomy").glob("*.csv")):

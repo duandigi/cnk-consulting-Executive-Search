@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.9.0 - 2026-12-18
+
+- Added module 15 Candidate persona, psychology and culture with 8 sub-skills: personality from behavior, level and education mindset, vision and ambition, psychological drivers, host-country culture, Vietnam regional culture, numerology belief layer, expert judgment and advice.
+- Expert mandate: judge, interpret, estimate, and advise with basis, range, confidence, and alternative reading; estimates labeled, never disguised as facts.
+- Numerology and belief readings only on explicit request, consent for birth date, clearly separated, zero weight in selection, ranking, or pricing; culture treated as environment hypothesis, never individual stereotype.
+- Worked example 04: FDI plant manager persona with move probability estimate and offer advice. Master skill routes to 15 modules.
+
 ## 0.8.0 - 2026-12-18
 
 - Owner rejected talking without doing; module 14 rebuilt as executable system: 10 sub-skills (seven forces, industry structure, scenario forecast, forecast QA calibration), execution and independent QA agent roles, `scripts/forecast_registry.py` validator and scorer with tests.

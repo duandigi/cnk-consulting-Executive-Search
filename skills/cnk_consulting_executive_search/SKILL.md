@@ -34,6 +34,7 @@ Route each request to the smallest set of specialist modules needed, then run in
 - 12 Independent QA: evidence, calculations, taxonomy, salary method, brand claims, publication gate, eval cases.
 - 13 Graduate pipeline: fresher and junior supply, entry demand, starting salary, competition difficulty for job seekers (`scripts/competition_score.py`). Pipeline intelligence, not mass recruitment by default.
 - 14 Industry, market and macro forecast: PESTLE plus health forces, difficulty and potential scoring, scenario forecasting with registry and review dates. Ten sub-skills under module 14, execution and QA agents in `skills/agents/README.md`, forecast validation in `scripts/forecast_registry.py`.
+- 15 Candidate persona, psychology and culture: personality from behavior, level and education mindset, vision, psychological drivers, host-country and regional culture, expert judgment and advice; numerology only as optional labeled belief layer with zero decision weight. Eight sub-skills under module 15.
 
 Module files live in the repository under `skills/modules/`.
 

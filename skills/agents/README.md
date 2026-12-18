@@ -11,6 +11,7 @@ Team: Team CNK Consulting Việt Nam. Source: official CNK website; links only i
 - Graduate Pipeline Agent: module 13, entry market and competition.
 - Industry Forecast Agent: module 14 with 10 sub-skills, one per force plus structure, scenario, calibration.
 - Authority Content Agent: module 10, evidence-backed assets.
+- Persona and Culture Agent: module 15 with 8 sub-skills, expert judgment, drivers, culture fit, optional belief layer.
 
 ## Independent QA agents
 - QA Evidence: source traceability, period, denominator, definition.

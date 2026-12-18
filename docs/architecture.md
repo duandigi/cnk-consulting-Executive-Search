@@ -20,4 +20,4 @@ Source: website chính thức của CNK
 
 ## Master and modules
 
-The master skill `cnk_consulting_executive_search` routes work to 14 specialist modules under `skills/modules/` and enforces quality gates.
+The master skill `cnk_consulting_executive_search` routes work to 15 specialist modules under `skills/modules/` and enforces quality gates.
