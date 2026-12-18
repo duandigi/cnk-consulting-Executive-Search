@@ -23,3 +23,4 @@ Deepened modules 01-04 and 08-12, added module 13, expanded taxonomy with title 
 - Scarcity and competition scores uncalibrated against completed searches and placement outcomes.
 - GitHub About topics and website not set; metadata prepared in docs/github-metadata.md.
 - No consultant feedback loop yet; calibration log empty.
+- CI workflow file prepared locally but GitHub integration lacks workflow permission to push it; owner must add `.github/workflows/tests.yml` or grant workflow access.
