@@ -2,7 +2,7 @@
 
 Team: Team CNK Consulting Việt Nam
 
-Source website: https://cnk-consulting.com.vn/
+Source: website chính thức của CNK
 
 | Firm | Segment | Sectors | Services | Public fee or guarantee | Authority content | Verified facts | Marketing claims |
 | --- | --- | --- | --- | --- | --- | --- | --- |

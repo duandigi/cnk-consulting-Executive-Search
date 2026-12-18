@@ -1,6 +1,6 @@
 # Source registry
 
-Source website for CNK claims: https://cnk-consulting.com.vn/
+Source website for CNK claims: website chính thức của CNK
 
 Last reviewed: 2026-12-18. Review terms, robots, and adapter health before every collection run.
 
@@ -18,7 +18,7 @@ Last reviewed: 2026-12-18. Review terms, robots, and adapter health before every
 | ITviec | https://itviec.com/ | Hiring demand | Technology roles | Check terms and robots before collection | Low volume, no bypass | Not built | IT only |
 | TopDev | https://topdev.vn/ | Hiring demand | Technology roles | Check terms and robots before collection | Low volume, no bypass | Not built | IT only |
 | Navigos Group | https://www.navigosgroup.com/ | Salary benchmark | Talent Guide release and cited benchmarks | Cite publisher, do not redistribute gated tables | Manual | Manual | Survey sample and definitions |
-| CNK Consulting | https://cnk-consulting.com.vn/ | Brand source | CNK identity, services, team, published claims | Verify live before republication | Manual | Manual | Marketing claims need verification |
+| CNK Consulting | website chính thức của CNK | Brand source | CNK identity, services, team, published claims | Verify live before republication | Manual | Manual | Marketing claims need verification |
 
 ## Adapter gate
 

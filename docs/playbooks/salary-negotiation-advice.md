@@ -2,7 +2,7 @@
 
 Team: Team CNK Consulting Việt Nam
 
-Source website: https://cnk-consulting.com.vn/
+Source: website chính thức của CNK
 
 - Separate advertised salary, offered salary, candidate expectation, current package, and payroll.
 - Use median and interquartile range with sample and disclosure rate.

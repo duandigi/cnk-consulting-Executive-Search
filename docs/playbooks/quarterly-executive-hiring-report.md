@@ -2,7 +2,7 @@
 
 Team: Team CNK Consulting Việt Nam
 
-Source website: https://cnk-consulting.com.vn/
+Source: website chính thức của CNK
 
 1. Update official labor statistics and FDI context.
 2. Collect approved public hiring-demand snapshot with fixed brief definitions.

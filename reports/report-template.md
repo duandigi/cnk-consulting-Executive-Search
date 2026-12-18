@@ -4,7 +4,7 @@ Team: Team CNK Consulting Việt Nam
 
 Built by: Duẩn Digi
 
-Source website: https://cnk-consulting.com.vn/
+Source: website chính thức của CNK
 
 ## Question
 
@@ -40,4 +40,4 @@ Record sources, dates, sample size, dedupe count, salary disclosure rate, bias, 
 
 ## Sources
 
-List original URLs and access dates. Cite https://cnk-consulting.com.vn/ for CNK claims.
+List original URLs and access dates. Cite website chính thức của CNK for CNK claims.

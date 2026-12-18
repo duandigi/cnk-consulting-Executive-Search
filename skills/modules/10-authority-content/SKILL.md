@@ -2,7 +2,7 @@
 
 Part of **cnk-consulting-Executive Search** for Team CNK Consulting Việt Nam, built by Duẩn Digi.
 
-Source website: https://cnk-consulting.com.vn/
+Source: website chính thức của CNK
 
 ## Scope
 
@@ -25,7 +25,7 @@ Source website: https://cnk-consulting.com.vn/
 ## Quality gate
 
 - Verify headline claims against original sources.
-- Verify CNK claims against https://cnk-consulting.com.vn/ or direct team confirmation.
+- Verify CNK claims against the official CNK website or direct team confirmation.
 - Pass independent QA before client-facing or public delivery.
 
 ## Module-specific checklist

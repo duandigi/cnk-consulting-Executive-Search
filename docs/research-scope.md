@@ -6,7 +6,7 @@ Team: Team CNK Consulting Việt Nam
 
 Built by: Duẩn Digi
 
-Source website: https://cnk-consulting.com.vn/
+Source: website chính thức của CNK
 
 ## Research questions
 

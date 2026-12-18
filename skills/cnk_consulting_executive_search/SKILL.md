@@ -6,8 +6,8 @@
 - Repository: cnk-consulting-Executive-Search, a public market-research project.
 - Team: Team CNK Consulting Việt Nam.
 - Built by: Duẩn Digi.
-- Source website: https://cnk-consulting.com.vn/
-- Executive search source page: https://cnk-consulting.com.vn/services/executive-search-services/
+- Source: website chính thức của CNK
+- Executive search source page: trang dịch vụ executive search của CNK
 - Cite the CNK website for CNK identity, services, team, process, sectors, fees, guarantees, and published results. Verify current claims live before republication.
 
 ## Purpose
@@ -91,7 +91,7 @@ Never merge these layers into one unexplained headline number.
 
 ## Quality gates
 
-- CNK claims verified against https://cnk-consulting.com.vn/ or direct team confirmation.
+- CNK claims verified against the official CNK website or direct team confirmation.
 - Headline numbers verified against original source, period, unit, denominator, and population.
 - Clean records inspected against original postings.
 - Dedupe, missingness, salary disclosure, and bias reported.

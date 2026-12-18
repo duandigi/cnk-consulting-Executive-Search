@@ -6,7 +6,7 @@ Team: Team CNK Consulting Việt Nam
 
 Built by: Duẩn Digi
 
-Source website: https://cnk-consulting.com.vn/
+Source: website chính thức của CNK
 
 Date: 2026-12-18
 
@@ -94,7 +94,7 @@ Lessons learned:
 - Research before writing, with competitor and source evidence.
 - Independent QA must not approve its own production work.
 - Information gain means original analysis, not rewritten competitor content.
-- Brand claims need a canonical source. For CNK, that source is https://cnk-consulting.com.vn/ plus direct team confirmation.
+- Brand claims need a canonical source. For CNK, that source is website chính thức của CNK plus direct team confirmation.
 - A master skill should orchestrate specialist modules and enforce quality gates.
 
 CNK adaptation:

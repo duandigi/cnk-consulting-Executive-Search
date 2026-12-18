@@ -2,7 +2,7 @@
 
 Team: Team CNK Consulting Việt Nam
 
-Source website: https://cnk-consulting.com.vn/
+Source: website chính thức của CNK
 
 Public version must not contain confidential candidate data.
 

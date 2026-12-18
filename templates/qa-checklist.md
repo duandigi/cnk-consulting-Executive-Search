@@ -1,7 +1,7 @@
 # Independent QA checklist
 
 - [ ] Decision and confidentiality level are explicit.
-- [ ] CNK claims verified against https://cnk-consulting.com.vn/ or team confirmation.
+- [ ] CNK claims verified against the official CNK website or team confirmation.
 - [ ] Headline numbers verified against original sources.
 - [ ] Sample, dedupe, missingness, and salary disclosure reported.
 - [ ] Salary basis and segment comparability checked.

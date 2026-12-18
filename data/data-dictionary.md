@@ -1,6 +1,6 @@
 # Data dictionary
 
-Project: cnk-consulting-Executive Search. Team: Team CNK Consulting Việt Nam. Built by: Duẩn Digi. Source website: https://cnk-consulting.com.vn/
+Project: cnk-consulting-Executive Search. Team: Team CNK Consulting Việt Nam. Built by: Duẩn Digi. Source: website chính thức của CNK
 
 | Field | Type | Required | Rule |
 | --- | --- | --- | --- |

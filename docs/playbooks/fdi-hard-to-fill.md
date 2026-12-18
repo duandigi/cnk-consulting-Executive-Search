@@ -2,7 +2,7 @@
 
 Team: Team CNK Consulting Việt Nam
 
-Source website: https://cnk-consulting.com.vn/
+Source: website chính thức của CNK
 
 - Define plant or office context, reporting line, language, technical must-haves, and location constraints.
 - Map same-industry, adjacent-industry, supplier, customer, and FDI talent pools.
