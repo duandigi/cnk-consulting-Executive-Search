@@ -1,0 +1,12 @@
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*secret*
+data/raw/
+data/private/
+reports/private/
+__pycache__/
+.venv/
+node_modules/
