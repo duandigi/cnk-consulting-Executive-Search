@@ -24,3 +24,6 @@ Deepened modules 01-04 and 08-12, added module 13, expanded taxonomy with title 
 - GitHub About topics and website not set; metadata prepared in docs/github-metadata.md.
 - No consultant feedback loop yet; calibration log empty.
 - CI workflow file prepared locally but GitHub integration lacks workflow permission to push it; owner must add `.github/workflows/tests.yml` or grant workflow access.
+
+## Fixed in v0.6.0
+Competition score script, taxonomy precision script with synthetic labeled sample, large synthetic salary dataset passing the reportable gate, calibration log and graduate brief templates, snapshot design, SECURITY.md, eval results record, skill version and triggers. Remaining open items are the live-data, hand-labeling, calibration, GitHub About, consultant feedback, and CI permission items above; none can be closed by writing more documents.

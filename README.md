@@ -50,7 +50,7 @@ It defines source hierarchy, research workflow, salary benchmark rules, talent-s
 - `docs/` — learning log, architecture, source registry, roadmap, GitHub metadata, and playbooks.
 - `taxonomy/` — Vietnamese and English function, seniority, industry, and location taxonomy.
 - `templates/` — client brief, salary benchmark, talent map, scarcity feasibility, competitor matrix, QA checklist and QA scorecard.
-- `scripts/` — original schema validator, salary benchmark, scarcity score, and consistency check tools.
+- `scripts/` — original schema validator, salary benchmark, scarcity score, competition score, taxonomy precision, and consistency check tools.
 - `examples/` — dữ liệu synthetic ghi rõ để test công cụ, báo cáo mẫu 01 và bài test 02 về việc làm sinh viên mới ra trường.
 - `tests/` — test tự động cho validator, salary benchmark và scarcity score.
 - `evals/` — bộ case đánh giá hành vi skill sau mỗi lần nâng cấp.

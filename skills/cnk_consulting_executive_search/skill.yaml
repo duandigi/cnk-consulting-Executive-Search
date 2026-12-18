@@ -3,3 +3,11 @@ title: cnk-consulting-Executive Search
 description: "Skill master cnk-consulting-Executive Search phục vụ Team CNK Consulting Việt Nam nghiên cứu thị trường executive search, headhunting, lương, talent mapping và vị trí khó tuyển, do Duẩn Digi xây dựng."
 category: Work and knowledge
 include_in_prompt: false
+version: 0.6.0
+triggers:
+  - executive search Vietnam
+  - headhunting Vietnam
+  - salary benchmark management
+  - talent mapping
+  - hard-to-fill roles
+  - graduate pipeline Vietnam

@@ -43,3 +43,27 @@ class TestScarcityScore(unittest.TestCase):
     def test_rejects_out_of_range_and_unknown(self):
         with self.assertRaises(ValueError): scarcity_score(dict(employer_demand=6))
         with self.assertRaises(ValueError): scarcity_score(dict(nope=1))
+
+from competition_score import competition_score
+from taxonomy_precision import precision
+
+class TestCompetitionAndTaxonomy(unittest.TestCase):
+    def test_competition_fresher_it_example(self):
+        r = competition_score(dict(entry_demand_change=5, experience_inflation=4,
+            graduate_supply=4, salary_pressure_down=4, ai_substitution=5,
+            language_certification=2, location_concentration=3))
+        self.assertEqual(r["score"], 81.0); self.assertEqual(r["band"], "Difficult")
+    def test_competition_missing_renormalizes(self):
+        r = competition_score(dict(entry_demand_change=5))
+        self.assertEqual(r["score"], 100.0); self.assertEqual(r["evidence_coverage"], "weak")
+    def test_taxonomy_precision_synthetic(self):
+        with open(ROOT / "examples/labeled-titles-synthetic.csv", encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        r = precision(rows)
+        self.assertEqual(r["function"]["n"], 60)
+        self.assertGreaterEqual(r["function"]["accuracy_percent"], 90)
+        self.assertFalse(r["publishable"])  # synthetic sample under 200 titles
+    def test_large_synthetic_salary_reportable(self):
+        r = subprocess.run([sys.executable, str(ROOT / "scripts/salary_benchmark.py"), str(ROOT / "examples/synthetic-jobs-large.csv")], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0); self.assertIn("label=reportable", r.stdout)
+        self.assertIn("disclosure=80.0%", r.stdout)

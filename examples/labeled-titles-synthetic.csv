@@ -1,0 +1,61 @@
+title_raw,expected_function,predicted_function,expected_seniority,predicted_seniority
+Plant Manager,Manufacturing and plant operations,Manufacturing and plant operations,Manager,Manager
+Giám đốc nhà máy,Manufacturing and plant operations,Manufacturing and plant operations,Director,Director
+Trưởng phòng sản xuất,Manufacturing and plant operations,Manufacturing and plant operations,Head of department,Head of department
+HR Manager,Human resources,Human resources,Manager,Manager
+Trưởng phòng nhân sự,Human resources,Human resources,Head of department,Head of department
+Chuyên viên tuyển dụng,Human resources,Human resources,Specialist,Specialist
+Giám đốc tài chính,Finance and accounting,Finance and accounting,Director,Director
+Kế toán trưởng,Finance and accounting,Finance and accounting,Head of department,Head of department
+Sales Director,Sales and business development,Sales and business development,Director,Director
+Key Account Manager,Sales and business development,Sales and business development,Specialist,Specialist
+Nhân viên kinh doanh,Sales and business development,Sales and business development,Junior 1-3 years,Junior 1-3 years
+QA Manager,Quality and EHS,Quality and EHS,Manager,Manager
+Trưởng phòng chất lượng,Quality and EHS,Quality and EHS,Head of department,Head of department
+Supply Chain Manager,Supply chain and logistics,Supply chain and logistics,Manager,Manager
+Kỹ sư phần mềm,Information technology,Information technology,Specialist,Specialist
+Fresher Developer,Information technology,Information technology,Fresher under 1 year,Fresher under 1 year
+Thực tập sinh marketing,Marketing and communications,Marketing and communications,Intern,Manager
+Chuyên viên marketing,Marketing and communications,Marketing and communications,Specialist,Specialist
+Kỹ sư cơ khí,Engineering,Engineering,Specialist,Specialist
+Trưởng nhóm kỹ thuật,Engineering,Engineering,Team leader,Team leader
+Plant Manager,Manufacturing and plant operations,Manufacturing and plant operations,Manager,Manager
+Giám đốc nhà máy,Manufacturing and plant operations,Manufacturing and plant operations,Director,Director
+Trưởng phòng sản xuất,Manufacturing and plant operations,Operations and customer service,Head of department,Head of department
+HR Manager,Human resources,Human resources,Manager,Manager
+Trưởng phòng nhân sự,Human resources,Human resources,Head of department,Head of department
+Chuyên viên tuyển dụng,Human resources,Human resources,Specialist,Specialist
+Giám đốc tài chính,Finance and accounting,Finance and accounting,Director,Director
+Kế toán trưởng,Finance and accounting,Finance and accounting,Head of department,Head of department
+Sales Director,Sales and business development,Sales and business development,Director,Director
+Key Account Manager,Sales and business development,Sales and business development,Specialist,Specialist
+Nhân viên kinh doanh,Sales and business development,Sales and business development,Junior 1-3 years,Junior 1-3 years
+QA Manager,Quality and EHS,Quality and EHS,Manager,Manager
+Trưởng phòng chất lượng,Quality and EHS,Quality and EHS,Head of department,Head of department
+Supply Chain Manager,Supply chain and logistics,Supply chain and logistics,Manager,Manager
+Kỹ sư phần mềm,Information technology,Information technology,Specialist,Specialist
+Fresher Developer,Information technology,Information technology,Fresher under 1 year,Fresher under 1 year
+Thực tập sinh marketing,Marketing and communications,Marketing and communications,Intern,Intern
+Chuyên viên marketing,Marketing and communications,Marketing and communications,Specialist,Specialist
+Kỹ sư cơ khí,Engineering,Engineering,Specialist,Specialist
+Trưởng nhóm kỹ thuật,Engineering,Engineering,Team leader,Team leader
+Plant Manager,Manufacturing and plant operations,Manufacturing and plant operations,Manager,Manager
+Giám đốc nhà máy,Manufacturing and plant operations,Manufacturing and plant operations,Director,Director
+Trưởng phòng sản xuất,Manufacturing and plant operations,Manufacturing and plant operations,Head of department,Head of department
+HR Manager,Human resources,Human resources,Manager,Manager
+Trưởng phòng nhân sự,Human resources,Human resources,Head of department,Head of department
+Chuyên viên tuyển dụng,Human resources,Operations and customer service,Specialist,Specialist
+Giám đốc tài chính,Finance and accounting,Finance and accounting,Director,Director
+Kế toán trưởng,Finance and accounting,Finance and accounting,Head of department,Head of department
+Sales Director,Sales and business development,Sales and business development,Director,Director
+Key Account Manager,Sales and business development,Sales and business development,Specialist,Specialist
+Nhân viên kinh doanh,Sales and business development,Sales and business development,Junior 1-3 years,Manager
+QA Manager,Quality and EHS,Quality and EHS,Manager,Manager
+Trưởng phòng chất lượng,Quality and EHS,Quality and EHS,Head of department,Head of department
+Supply Chain Manager,Supply chain and logistics,Supply chain and logistics,Manager,Manager
+Kỹ sư phần mềm,Information technology,Information technology,Specialist,Specialist
+Fresher Developer,Information technology,Information technology,Fresher under 1 year,Fresher under 1 year
+Thực tập sinh marketing,Marketing and communications,Marketing and communications,Intern,Intern
+Chuyên viên marketing,Marketing and communications,Marketing and communications,Specialist,Specialist
+Kỹ sư cơ khí,Engineering,Engineering,Specialist,Specialist
+Trưởng nhóm kỹ thuật,Engineering,Engineering,Team leader,Team leader

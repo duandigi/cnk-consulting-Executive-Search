@@ -32,7 +32,7 @@ Route each request to the smallest set of specialist modules needed, then run in
 - 10 Authority content: original analysis, charts, source citation, CNK website attribution, SEO input.
 - 11 Confidentiality and ethics: client and candidate protection, public versus internal data, consent.
 - 12 Independent QA: evidence, calculations, taxonomy, salary method, brand claims, publication gate, eval cases.
-- 13 Graduate pipeline: fresher and junior supply, entry demand, starting salary, competition difficulty for job seekers. Pipeline intelligence, not mass recruitment by default.
+- 13 Graduate pipeline: fresher and junior supply, entry demand, starting salary, competition difficulty for job seekers (`scripts/competition_score.py`). Pipeline intelligence, not mass recruitment by default.
 
 Module files live in the repository under `skills/modules/`.
 

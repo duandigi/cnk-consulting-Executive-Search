@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0 - 2026-12-18
+
+- Completed remaining buildable gaps: `scripts/competition_score.py` for module 13, `scripts/taxonomy_precision.py` with synthetic labeled-title sample, large synthetic salary dataset passing the reportable gate, calibration log and graduate brief templates, snapshot design, SECURITY.md, eval results record, skill version and triggers.
+- Automated tests increased from 8 to 12.
+- Still open by nature, not by omission: live posting dataset and adapters, 200 hand-labeled real titles, score calibration on completed searches, GitHub About topics, consultant feedback, CI workflow permission.
+
 ## 0.5.0 - 2026-12-18
 
 - Owner review found the repository still weak; audit recorded in `docs/quality-audit.md`.
