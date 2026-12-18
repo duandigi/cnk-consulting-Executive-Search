@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.0 - 2026-12-18
+
+- Deepened the three core modules after owner review: 05 Salary benchmark (compensation decomposition, Vietnam gross/net conversion rules, segment comparability score, sample gates, triangulation, offer bands), 06 Talent mapping (company universe layers, Tier A/B/C, transferability matrix, title variants with scope signals, organization inference confidence, search waves), 07 Scarcity and feasibility (8-signal weighted scarcity score, evidence strength separated from score, feasibility rating, three scenarios, sensitivity, calibration log). Each deep module carries a synthetic worked example and blocking errors.
+- Added original `scripts/scarcity_score.py` with missing-signal re-normalization; worked example scores 67.0, band Scarce.
+- Upgraded salary and talent-map templates; added scarcity-feasibility template.
+- Automated tests increased from 5 to 8, all passing.
+- Website links remain exactly two, in README only, per owner instruction.
+
 ## 0.3.0 - 2026-12-18
 
 - Fixed P1/P2 audit findings: added LICENSE, initially all-rights-reserved and then changed to MIT at the owner's decision on 2026-12-18, revised sample report with primary NSO and Navigos release sources, moved sample report into examples, strengthened validator and salary benchmark, added automated tests, expanded taxonomy and source registry, deepened 12 modules, added consistency check, and documented run commands in README.

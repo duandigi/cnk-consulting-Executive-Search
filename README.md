@@ -82,6 +82,12 @@ Tính salary benchmark theo phân khúc comparable:
 python3 scripts/salary_benchmark.py examples/synthetic-jobs.csv
 ```
 
+Tính điểm khan hiếm theo thang 8 tín hiệu của module 07 (thiếu tín hiệu thì ghi `missing`, không ghi 0):
+
+```bash
+python3 scripts/scarcity_score.py --employer-demand 4 --repost-persistence 4 --salary-pressure 3 --language-certification 4 --supply-depth 3 --location-constraint 2 --scope-specificity 3 --competitor-intensity 3
+```
+
 Chạy test:
 
 ```bash

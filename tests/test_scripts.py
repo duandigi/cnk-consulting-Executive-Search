@@ -25,3 +25,21 @@ class TestScripts(unittest.TestCase):
     def test_missing_file_clean_error(self):
         r=self.run_script("validate_jobs_csv.py","/tmp/cnk-missing-file.csv"); self.assertEqual(r.returncode,1); self.assertNotIn("Traceback",r.stderr)
 if __name__=="__main__": unittest.main()
+
+sys.path.insert(0, str(ROOT / "scripts"))
+from scarcity_score import scarcity_score
+
+class TestScarcityScore(unittest.TestCase):
+    def test_worked_example(self):
+        r = scarcity_score(dict(employer_demand=4, repost_persistence=4, salary_pressure=3,
+                                language_certification=4, supply_depth=3, location_constraint=2,
+                                scope_specificity=3, competitor_intensity=3))
+        self.assertEqual(r["score"], 67.0); self.assertEqual(r["band"], "Scarce")
+        self.assertEqual(r["coverage_percent"], 100)
+    def test_missing_renormalizes_not_zero(self):
+        r = scarcity_score(dict(employer_demand=5))
+        self.assertEqual(r["score"], 100.0); self.assertEqual(r["coverage_percent"], 15)
+        self.assertEqual(r["evidence_coverage"], "weak")
+    def test_rejects_out_of_range_and_unknown(self):
+        with self.assertRaises(ValueError): scarcity_score(dict(employer_demand=6))
+        with self.assertRaises(ValueError): scarcity_score(dict(nope=1))

@@ -24,9 +24,9 @@ Route each request to the smallest set of specialist modules needed, then run in
 - 02 Hiring demand: public job postings, employer demand, role mix, freshness, repost signals.
 - 03 Source adapters: source registry, public-page collection design, rate limits, terms, adapter health.
 - 04 Data cleaning: raw to clean schema, dedupe, taxonomy mapping, missing-field audit.
-- 05 Salary benchmark: disclosure rate, median, interquartile range, gross or net, total compensation.
-- 06 Talent mapping: target company types, adjacent industries, language pools, location pools, exclusions.
-- 07 Scarcity and feasibility: evidence strength, brief trade-offs, timeline scenarios.
+- 05 Salary benchmark: compensation decomposition, gross/net rules, comparability score, sample gates, offer bands. Deep module with worked example.
+- 06 Talent mapping: company universe layers, Tier A/B/C, transferability matrix, title variants, search waves, exclusions first. Deep module with worked example.
+- 07 Scarcity and feasibility: 8-signal weighted scarcity score (`scripts/scarcity_score.py`), evidence strength kept separate, feasibility rating, scenarios, sensitivity, calibration log. Deep module with worked example.
 - 08 Competitor headhunter intelligence: positioning, sectors, services, authority content, public claims.
 - 09 FDI and hard-to-fill hiring: plant, technical, bilingual, confidential, and first-local-hire roles.
 - 10 Authority content: original analysis, charts, source citation, CNK website attribution, SEO input.
