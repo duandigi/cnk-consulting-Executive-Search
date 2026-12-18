@@ -4,7 +4,7 @@ Dự án nghiên cứu thị trường công khai phục vụ **Team CNK Consult
 
 Tên hiển thị: **cnk-consulting-Executive Search**. Tên kỹ thuật trên GitHub: `cnk-consulting-Executive-Search` vì GitHub không dùng khoảng trắng trong tên repo.
 
-Trạng thái: repo local đã khởi tạo Git, chưa có remote GitHub công khai. Giấy phép: MIT, xem `LICENSE`. Nội dung gốc của CNK được dùng lại theo MIT; số liệu và tài liệu của bên thứ ba vẫn thuộc chủ sở hữu của chúng.
+Trạng thái: repo công khai trên GitHub tại https://github.com/duandigi/cnk-consulting-Executive-Search Giấy phép: MIT, xem `LICENSE`. Nội dung gốc của CNK được dùng lại theo MIT; số liệu và tài liệu của bên thứ ba vẫn thuộc chủ sở hữu của chúng.
 
 Source website: https://cnk-consulting.com.vn/
 
