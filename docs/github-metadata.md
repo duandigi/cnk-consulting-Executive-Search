@@ -8,7 +8,7 @@ Visibility: Public
 
 ## GitHub description
 
-cnk-consulting-Executive Search là dự án nghiên cứu thị trường executive search và headhunting tại Việt Nam của Team CNK Consulting Việt Nam, do Duẩn Digi xây dựng: benchmark lương quản lý cấp cao, talent mapping, tuyển dụng FDI và vị trí khó tuyển. Nguồn: website CNK
+cnk-consulting-Executive Search là dự án nghiên cứu thị trường executive search và headhunting tại Việt Nam của Team CNK Consulting Việt Nam, do Duẩn Digi xây dựng: benchmark lương quản lý cấp cao, talent mapping, tuyển dụng FDI và vị trí khó tuyển. Nguồn: website chính thức của CNK
 
 Character count: 278
 
@@ -18,7 +18,7 @@ cnk-consulting-Executive Search là dự án nghiên cứu thị trường execu
 
 ## Website
 
-website chính thức của CNK
+Website chính thức của CNK, link duy nhất giữ trong README.
 
 ## Topics
 

@@ -12,7 +12,7 @@ Executive search services: https://cnk-consulting.com.vn/services/executive-sear
 
 ## Mô tả chuẩn SEO
 
-cnk-consulting-Executive Search là dự án nghiên cứu thị trường executive search, headhunting và tuyển dụng nhân sự cấp cao tại Việt Nam, phục vụ Team CNK Consulting Việt Nam và do Duẩn Digi xây dựng. Repo cung cấp skill nghiên cứu, taxonomy nghề nghiệp, phương pháp benchmark lương quản lý, talent mapping, phân tích nhu cầu tuyển dụng FDI, đánh giá độ khan hiếm nhân tài và playbook cho vị trí khó tuyển, vị trí bảo mật, giám đốc, chuyên gia và C-level. Dữ liệu nghiên cứu tách rõ thống kê lao động chính thức, nhu cầu tuyển dụng từ tin đăng và benchmark lương khảo sát, kèm kiểm chứng nguồn, QA độc lập và quy tắc bảo mật khách hàng, ứng viên. Nguồn website: https://website CNK/
+cnk-consulting-Executive Search là dự án nghiên cứu thị trường executive search, headhunting và tuyển dụng nhân sự cấp cao tại Việt Nam, phục vụ Team CNK Consulting Việt Nam và do Duẩn Digi xây dựng. Repo cung cấp skill nghiên cứu, taxonomy nghề nghiệp, phương pháp benchmark lương quản lý, talent mapping, phân tích nhu cầu tuyển dụng FDI, đánh giá độ khan hiếm nhân tài và playbook cho vị trí khó tuyển, vị trí bảo mật, giám đốc, chuyên gia và C-level. Dữ liệu nghiên cứu tách rõ thống kê lao động chính thức, nhu cầu tuyển dụng từ tin đăng và benchmark lương khảo sát, kèm kiểm chứng nguồn, QA độc lập và quy tắc bảo mật khách hàng, ứng viên. Nguồn: website chính thức của CNK.
 
 ## Purpose
 

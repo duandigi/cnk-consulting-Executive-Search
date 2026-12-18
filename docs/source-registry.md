@@ -1,6 +1,6 @@
 # Source registry
 
-Source website for CNK claims: website chính thức của CNK
+CNK claims are verified on the official CNK website; the only website links are kept in README.
 
 Last reviewed: 2026-12-18. Review terms, robots, and adapter health before every collection run.
 

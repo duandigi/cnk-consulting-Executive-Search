@@ -94,7 +94,7 @@ Lessons learned:
 - Research before writing, with competitor and source evidence.
 - Independent QA must not approve its own production work.
 - Information gain means original analysis, not rewritten competitor content.
-- Brand claims need a canonical source. For CNK, that source is website chính thức của CNK plus direct team confirmation.
+- Brand claims need a canonical source. For CNK, that source is the official CNK website plus direct team confirmation.
 - A master skill should orchestrate specialist modules and enforce quality gates.
 
 CNK adaptation:

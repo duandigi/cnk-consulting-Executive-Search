@@ -1,7 +1,7 @@
 # Báo cáo mẫu 01 — Thị trường nhân sự quản lý cấp cao Việt Nam
 
 **Dự án:** cnk-consulting-Executive Search — nghiên cứu thị trường của Team CNK Consulting Việt Nam, do Duẩn Digi làm.
-**Nguồn website:** website chính thức của CNK
+**Nguồn:** website chính thức của CNK
 **Ngày lập:** 18/12/2026
 **Trạng thái:** báo cáo mẫu nội bộ để kiểm chứng skill `cnk_consulting_executive_search`, chưa phải bản công bố chính thức của CNK. Các mốc lương chi tiết cần đối chiếu Talent Guide 2026 bản gốc trước khi dùng cho khách hoặc công bố.
 
@@ -54,4 +54,4 @@ Nguồn dẫn lại: VnExpress International và Dân Việt về Talent Guide 2
 - Lập talent map theo cụm công nghiệp cho một ngành ưu tiên do Team CNK chọn.
 
 ---
-*Ghi nguồn: website CNK website chính thức của CNK cho danh tính và dịch vụ executive search của CNK. Số liệu lao động thuộc Cục Thống kê; số liệu lương thuộc Navigos Group như đã dẫn. Báo cáo không sao chép dữ liệu, code hay file của repo bên thứ ba.*
+*Ghi nguồn: website chính thức của CNK cho danh tính và dịch vụ executive search của CNK. Số liệu lao động thuộc Cục Thống kê; số liệu lương thuộc Navigos Group như đã dẫn. Báo cáo không sao chép dữ liệu, code hay file của repo bên thứ ba.*

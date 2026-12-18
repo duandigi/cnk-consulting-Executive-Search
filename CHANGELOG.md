@@ -16,4 +16,4 @@
 ## 0.1.0 - 2026-12-18
 
 - Initial README, research scope, data dictionary, report template, and dedicated CNK skill scaffold.
-- Source website recorded as website chính thức của CNK.
+- Source website recorded as the official CNK website.
