@@ -1,0 +1,13 @@
+industry_en,political_policy,economic,social,technology,legal_regulatory,environment_climate,health,note
+Industrial manufacturing,high,high,medium,high,medium,medium,medium,Starting hypothesis revise with evidence
+Electronics and high technology,high,high,medium,high,medium,medium,low,Export and tariff exposure
+Information technology,medium,high,medium,high,medium,low,low,AI substitution channel
+Pharmaceuticals and healthcare,high,medium,high,medium,high,low,high,Regulation and care demand
+Banking and finance,high,high,medium,high,high,low,low,Credit cycle channel
+Real estate and construction,high,high,medium,low,high,medium,medium,Public investment and credit
+Retail and commerce,medium,high,high,medium,medium,low,medium,Consumption channel
+Energy,high,high,low,high,high,high,medium,Transition and climate
+Hospitality and tourism,medium,high,high,low,medium,high,high,Health and climate shocks
+Education and training,high,medium,high,medium,high,low,medium,Demographics and policy
+Logistics and supply chain,medium,high,medium,medium,medium,high,medium,Trade and fuel channel
+High-tech agriculture,high,medium,medium,medium,medium,high,medium,Climate and export standards

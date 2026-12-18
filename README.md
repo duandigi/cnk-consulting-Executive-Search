@@ -46,7 +46,7 @@ It defines source hierarchy, research workflow, salary benchmark rules, talent-s
 ## Repository structure
 
 - `skills/cnk_consulting_executive_search/` — master skill named cnk-consulting-Executive Search.
-- `skills/modules/` — 13 specialist modules from market intelligence to graduate pipeline.
+- `skills/modules/` — 14 specialist modules from market intelligence to industry and macro forecast.
 - `docs/` — learning log, architecture, source registry, roadmap, GitHub metadata, and playbooks.
 - `taxonomy/` — Vietnamese and English function, seniority, industry, and location taxonomy.
 - `templates/` — client brief, salary benchmark, talent map, scarcity feasibility, competitor matrix, QA checklist and QA scorecard.

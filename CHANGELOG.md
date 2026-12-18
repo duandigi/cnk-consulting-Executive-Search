@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.0 - 2026-12-18
+
+- Added module 14 Industry, market and macro forecast: PESTLE plus health force framework with transmission channels to occupations, difficulty and potential scoring kept separate, scenario forecasting with baseline, leading indicators, probability language, sensitivity, forecast registry, and review scoring.
+- Added indicator registry, industry outlook and forecast registry templates, and industry sensitivity matrix as starting hypothesis.
+- Master skill now routes to 14 modules; consistency check expects 14.
+
 ## 0.6.0 - 2026-12-18
 
 - Completed remaining buildable gaps: `scripts/competition_score.py` for module 13, `scripts/taxonomy_precision.py` with synthetic labeled-title sample, large synthetic salary dataset passing the reportable gate, calibration log and graduate brief templates, snapshot design, SECURITY.md, eval results record, skill version and triggers.

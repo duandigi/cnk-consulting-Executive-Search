@@ -16,6 +16,7 @@ Source: website chính thức của CNK
 - Competitor headhunter positioning, sectors, services, and published authority content.
 - FDI hiring demand and hard-to-fill roles in Vietnam.
 - Graduate and entry-level pipeline: supply, entry demand, starting salary, competition difficulty.
+- Industry and macro forecasting under political, economic, social, technology, legal, environment, and health forces, domestic and global, with scenario registry and review dates.
 
 ## Evidence layers
 
